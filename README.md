@@ -1,7 +1,10 @@
 <!-- readme-standard: 2026-11-02 -->
+> [!IMPORTANT]
+> **Unofficial. This is not Eric Osborne's own account.** It was made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. One word from him changes this home, hands it over or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+
 <img src="assets/banner.svg" alt="The record of this home on GitHub: a road of five numbered stops climbs and lights up one stop at a time, in indigo." width="100%">
 
-# <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> Eric-Osborne · the record
+# <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> The record of a home set up for Eric Osborne by a friend
 
 *What was done to this home on GitHub, in plain words, newest first.*
 
