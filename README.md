@@ -1,6 +1,6 @@
 <!-- readme-standard: 2026-11-02 -->
 > [!IMPORTANT]
-> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. It is his to keep, or gone, on one word from him. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. Eric Osborne has not been asked about it and has not agreed to anything. Eric Osborne's own site is the real front door: **<https://ericsosborne.com/>**. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. One word from Eric Osborne keeps it or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 
 <img src="assets/banner.svg" alt="The record of this home on GitHub: a road of five numbered stops climbs and lights up one stop at a time, in indigo." width="100%">
 
@@ -8,7 +8,7 @@
 
 *What was done to this home on GitHub, in plain words, newest first.*
 
-**Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before he was asked.** One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
+**Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before Eric Osborne was asked.** One word from Eric Osborne changes it, hands it over or closes it. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. Nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
 
 [![Read it](https://img.shields.io/badge/read-the_record-4444b0?style=flat-square)](https://eric-osborne.github.io/changelog-astro-public/)
 [![Map](https://img.shields.io/badge/map-where_everything_is-322a94?style=flat-square)](https://eric-osborne.github.io/changelog-astro-public/map/)
